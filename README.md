@@ -7,8 +7,8 @@
 Hafif, hızlı ve oyun dostu klip kaydedici.
 
 [![İndir](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%C4%B0ndir-Son%20S%C3%BCr%C3%BCm-brightgreen?style=for-the-badge)](https://github.com/Memirr/ns-klip-kaydedici/releases/latest)
-![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows)
-![Lisans](https://img.shields.io/badge/Fiyat-%C3%9Ccretsiz-orange?style=for-the-badge)
+[![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=for-the-badge&logo=windows)](https://github.com/Memirr/ns-klip-kaydedici/releases/latest)
+[![Ücretsiz](https://img.shields.io/badge/Fiyat-%C3%9Ccretsiz-orange?style=for-the-badge)](https://github.com/Memirr/ns-klip-kaydedici/releases/latest)
 
 </div>
 
